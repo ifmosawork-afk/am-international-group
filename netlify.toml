@@ -1,3 +1,0 @@
-# Plain static site: no build step, publish the project root as-is.
-[build]
-  publish = "."
